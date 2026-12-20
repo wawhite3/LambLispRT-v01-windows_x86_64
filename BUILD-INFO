@@ -1,0 +1,13 @@
+# LambLisp release provenance
+env:            windows_x86_64
+git_commit:     55cc224d43fb4a104cbd27f254bd7235884389ae
+git_describe:   fs-esp32s3-n8r2-01-20261219_041100-124-g55cc224d4
+git_branch:     HEAD
+git_origin:     https://github.com/wawhite3/Lamb-v01.git
+tree_state:     clean -- this binary is reproducible from the commit above
+pushed_to_origin: 0 commit(s) ahead of origin/master
+build_utc:      2026-12-20 09:43:54 UTC
+build_host:     fisher
+build_stamp:    W3_SYSTEM_VERSION "1.01.1797755525"
+feature_flags:  -DLL_BOARD_NAME='"windows_x86_64"' -DLL_POSIX=1 -DLL_ARDUINO=1 -DLL_COMMONIO=1 -DLL_NETWORK=0 -DLL_TERMIOS=0 -DLL_NCG=0 -DLL_BOARD_NAME 
+toolchain:      gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
